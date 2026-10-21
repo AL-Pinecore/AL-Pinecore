@@ -2,7 +2,7 @@
 
 I'm James Wang, a highschool student studying at Pennsylvania. I started off learning programming through game design & development (Unity, C#), and I'm currently learning new programming languages for app dev and AI.
 
-- 🌱 I’m currently learning Unity 6, TypeScript, C family, and Rust
+- 🌱 I’m currently learning Unity 6 & C family
 - 📫 How to reach me: email! alpinecoree@gmail.com
 - 😄 Pronouns: He/Him
 - ⚡ Fun fact: I owned a Minecraft server for 2 years! Feel free to ask me how to start one.
