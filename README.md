@@ -1,6 +1,6 @@
 ## Hi there 👋
 
-I'm James Wang, a highschool student studying at Pennsylvania. I started off learning programming through game design & development (Unity, C#), and I'm currently learning new programming languages for app dev and AI.
+I'm James Wang, a highschool student studying at Pennsylvania. I started off learning programming through game design & development (Unity, C#), and I'm currently learning new programming languages for app dev and Machine Learning.
 
 - 🌱 I’m currently learning Unity 6 & C family
 - 📫 How to reach me: email! alpinecoree@gmail.com
